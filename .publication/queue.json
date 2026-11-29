@@ -72,7 +72,7 @@
       "source": ".publication/articles/four-year-old-halli-galli-junior-red-riding-hood-gift-20261129.html",
       "target": "blog/four-year-old-halli-galli-junior-red-riding-hood-gift-20261129.html",
       "url": "https://toypoppo.kr/blog/four-year-old-halli-galli-junior-red-riding-hood-gift-20261129.html",
-      "status": "ready",
+      "status": "published",
       "editorialRevision": "2026-11-25",
       "scheduledTime": "12:10",
       "campaign": "coupang-week-20261126",
@@ -81,7 +81,9 @@
         123522,
         22443027
       ],
-      "verifiedAt": null
+      "verifiedAt": null,
+      "publishedAt": "2026-11-29T10:19:10.343Z",
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46251700813"
     },
     {
       "date": "2026-11-30",

@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-11-28T12:58:04.508Z",
-  "operationDate": "2026-11-28",
+  "updatedAt": "2026-11-29T10:19:10.343Z",
+  "operationDate": "2026-11-29",
   "items": [
     {
       "date": "2026-11-26",
@@ -72,7 +72,7 @@
       "description": "4세 보드게임을 고를 때 숫자가 적고 그림이 크면 모두 쉽다고 생각하기 쉽습니다. 하지만 같은 그림을 보고 먼저 반응하는 놀이와 혼자 길을 만드는 퍼즐은 재미도 부모 도움도 다릅니다. 할리갈리 주니어와 빨간모자 퍼즐게임을 함께 살펴보며 우리 집에 필요한 것이 ",
       "target": "blog/four-year-old-halli-galli-junior-red-riding-hood-gift-20261129.html",
       "url": "https://toypoppo.kr/blog/four-year-old-halli-galli-junior-red-riding-hood-gift-20261129.html",
-      "status": "ready",
+      "status": "published",
       "editorialRevision": "2026-11-25",
       "scheduledTime": "12:10",
       "campaign": "coupang-week-20261126",
@@ -81,7 +81,9 @@
         123522,
         22443027
       ],
-      "verifiedAt": null
+      "verifiedAt": null,
+      "publishedAt": "2026-11-29T10:19:10.343Z",
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46251700813"
     },
     {
       "date": "2026-11-30",
@@ -139,6 +141,6 @@
     }
   ],
   "todayCount": 1,
-  "readyCount": 4,
+  "readyCount": 3,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
