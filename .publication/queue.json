@@ -93,7 +93,7 @@
       "source": ".publication/articles/dixit-elementary-speaking-family-game-versus-ubongo-20261130.html",
       "target": "blog/dixit-elementary-speaking-family-game-versus-ubongo-20261130.html",
       "url": "https://toypoppo.kr/blog/dixit-elementary-speaking-family-game-versus-ubongo-20261130.html",
-      "status": "ready",
+      "status": "published",
       "editorialRevision": "2026-11-25",
       "scheduledTime": "12:10",
       "campaign": "coupang-week-20261126",
@@ -102,7 +102,9 @@
         5838348176,
         1745429
       ],
-      "verifiedAt": null
+      "verifiedAt": null,
+      "publishedAt": "2026-11-30T11:31:42.028Z",
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46410104057"
     },
     {
       "date": "2026-12-01",

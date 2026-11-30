@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-11-29T10:20:05.921Z",
-  "operationDate": "2026-11-29",
+  "updatedAt": "2026-11-30T11:31:42.028Z",
+  "operationDate": "2026-11-30",
   "items": [
     {
       "date": "2026-11-26",
@@ -92,7 +92,7 @@
       "description": "아이가 말을 더 잘했으면 해서 이야기 보드게임을 찾는다면 제품이 말하기를 자동으로 가르쳐줄 것이라는 기대부터 나눠보세요. 딕싯은 그림에 붙인 단서를 함께 해석하는 게임이고 우봉고는 도형 퍼즐을 완성하는 게임입니다. 정답이 분명한 활동을 좋아하는지 여러 해석이 ",
       "target": "blog/dixit-elementary-speaking-family-game-versus-ubongo-20261130.html",
       "url": "https://toypoppo.kr/blog/dixit-elementary-speaking-family-game-versus-ubongo-20261130.html",
-      "status": "ready",
+      "status": "published",
       "editorialRevision": "2026-11-25",
       "scheduledTime": "12:10",
       "campaign": "coupang-week-20261126",
@@ -101,7 +101,9 @@
         5838348176,
         1745429
       ],
-      "verifiedAt": null
+      "verifiedAt": null,
+      "publishedAt": "2026-11-30T11:31:42.028Z",
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46410104057"
     },
     {
       "date": "2026-12-01",
@@ -141,6 +143,6 @@
     }
   ],
   "todayCount": 1,
-  "readyCount": 3,
+  "readyCount": 2,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
