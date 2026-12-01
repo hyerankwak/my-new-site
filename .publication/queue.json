@@ -114,7 +114,7 @@
       "source": ".publication/articles/winter-break-elementary-uno-rummikub-family-game-20261201.html",
       "target": "blog/winter-break-elementary-uno-rummikub-family-game-20261201.html",
       "url": "https://toypoppo.kr/blog/winter-break-elementary-uno-rummikub-family-game-20261201.html",
-      "status": "ready",
+      "status": "published",
       "editorialRevision": "2026-11-25",
       "scheduledTime": "12:10",
       "campaign": "coupang-week-20261126",
@@ -123,7 +123,9 @@
         7578905440,
         4673650342
       ],
-      "verifiedAt": null
+      "verifiedAt": null,
+      "publishedAt": "2026-12-01T19:11:49.944Z",
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46723476981"
     },
     {
       "date": "2026-12-02",
