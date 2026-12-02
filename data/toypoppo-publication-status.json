@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-01T19:13:01.041Z",
-  "operationDate": "2026-12-02",
+  "updatedAt": "2026-12-02T16:06:13.509Z",
+  "operationDate": "2026-12-03",
   "items": [
     {
       "date": "2026-11-26",
@@ -132,7 +132,7 @@
       "description": "보드게임 선물을 고르다가 혼자도 할 수 있고 가족과도 할 수 있는 한 가지를 찾게 됩니다. 하지만 1인 길찾기 퍼즐인 빨간모자와 공동 보드에서 경쟁하는 블로커스는 대상 연령과 사용 장면부터 다릅니다. 유아의 개인 퍼즐과 초등 가족의 차례 놀이 중 어느 쪽이 필",
       "target": "blog/solo-preschool-puzzle-family-boardgame-redhood-blokus-20261202.html",
       "url": "https://toypoppo.kr/blog/solo-preschool-puzzle-family-boardgame-redhood-blokus-20261202.html",
-      "status": "ready",
+      "status": "published",
       "editorialRevision": "2026-11-25",
       "scheduledTime": "12:10",
       "campaign": "coupang-week-20261126",
@@ -141,10 +141,12 @@
         22443027,
         6801565553
       ],
-      "verifiedAt": null
+      "verifiedAt": null,
+      "publishedAt": "2026-12-02T16:06:13.509Z",
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46922321860"
     }
   ],
   "todayCount": 1,
-  "readyCount": 1,
+  "readyCount": 0,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }

@@ -135,7 +135,7 @@
       "source": ".publication/articles/solo-preschool-puzzle-family-boardgame-redhood-blokus-20261202.html",
       "target": "blog/solo-preschool-puzzle-family-boardgame-redhood-blokus-20261202.html",
       "url": "https://toypoppo.kr/blog/solo-preschool-puzzle-family-boardgame-redhood-blokus-20261202.html",
-      "status": "ready",
+      "status": "published",
       "editorialRevision": "2026-11-25",
       "scheduledTime": "12:10",
       "campaign": "coupang-week-20261126",
@@ -144,7 +144,9 @@
         22443027,
         6801565553
       ],
-      "verifiedAt": null
+      "verifiedAt": null,
+      "publishedAt": "2026-12-02T16:06:13.509Z",
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46922321860"
     }
   ]
 }
