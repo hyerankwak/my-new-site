@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-02T16:06:13.509Z",
-  "operationDate": "2026-12-03",
+  "updatedAt": "2026-12-03T18:09:07.239Z",
+  "operationDate": "2026-12-04",
   "items": [
     {
       "date": "2026-11-26",
@@ -146,7 +146,7 @@
       "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46922321860"
     }
   ],
-  "todayCount": 1,
+  "todayCount": 0,
   "readyCount": 0,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
