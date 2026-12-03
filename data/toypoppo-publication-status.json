@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-03T18:09:07.239Z",
+  "updatedAt": "2026-12-03T18:10:35.675Z",
   "operationDate": "2026-12-04",
   "items": [
     {
@@ -141,7 +141,7 @@
         22443027,
         6801565553
       ],
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-03T18:10:35.675Z",
       "publishedAt": "2026-12-02T16:06:13.509Z",
       "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/46922321860"
     }
