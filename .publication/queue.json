@@ -166,14 +166,17 @@
     {
       "date": "2026-12-15",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "평일 저녁 부모와 둘이 하는 게임, 길 막기와 퍼즐 대결 비교",
       "description": "둘이 마주 앉아 상대의 다음 수를 생각하는 재미와 같은 문제를 각자 풀어 보는 재미는 꽤 다릅니다. 아이가 자기 생각을 끝낼 때까지 기다려 주는 놀이를 좋아하면 길 막기부터 살펴보세요.",
       "source": ".publication/articles/family-two-player-evening-20261215.html",
       "target": "blog/family-two-player-evening-20261215.html",
       "url": "https://toypoppo.kr/blog/family-two-player-evening-20261215.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-15T12:39:52.423Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/49542014825"
     },
     {
       "date": "2026-12-16",
