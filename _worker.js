@@ -18,14 +18,24 @@ async function fairNoteResponse(request,env,now=Date.now()){
   const asset=await env.ASSETS.fetch(request);
   if(asset.status!==200)return asset;
   const out=new Response(asset.body,asset);out.headers.set('Cache-Control','no-store');
-  if(!open.length)return out;
   out.headers.delete('ETag');out.headers.delete('Content-Length');
   if(url.pathname==='/sitemap.xml'){
+    if (!open.length) return out;
     const urls=open.map(n=>'<url><loc>https://wedding-guide.co.kr'+prefix+n.slug+'</loc></url>').join('');
     return new Response((await out.text()).replace('</urlset>',urls+'</urlset>'),out);
   }
   const links=open.map(n=>'<li><a href="'+prefix+n.slug+'">'+escapeNote(n.title)+'</a></li>').join('');
-  return new HTMLRewriter().on('main',{element(e){e.append('<section><h2>이번 주 박람회 상담 준비</h2><ul>'+links+'</ul></section>',{html:true});}}).transform(out);
+  const today = new Date(now + 9 * 60 * 60 * 1000).toISOString().slice(0,10);
+  return new HTMLRewriter()
+    .on('[data-event-end]', {element(card) {
+      if (card.getAttribute('data-event-end') < today) card.remove();
+    }})
+    .on('#fair-results-count', {element(count) {
+      if (today > '2026-12-20') count.setInnerContent('현재 확인된 일정이 없습니다.');
+    }})
+    .on('main', {element(main) {
+      if (open.length) main.append('<section class="section"><h2>이번 주 박람회 상담 준비</h2><ul>'+links+'</ul></section>',{html:true});
+    }}).transform(out);
 }
 export default {
   async fetch(request, env) {
