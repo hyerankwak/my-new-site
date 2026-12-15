@@ -5,6 +5,8 @@ on:
     paths: ['.github/workflows/publish-toypoppo.yml']
   schedule:
     - cron: '10 * * * *'
+    # Additional checks after the two KST publication slots, without AI calls.
+    - cron: '37 3,11 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -32,7 +34,7 @@ jobs:
       - name: Select one due stored article
         id: due
         env:
-          DRY_RUN: ${{ github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.dry_run) }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
         run: |
           if [ "$DRY_RUN" = "true" ]; then
             node scripts/publish-toypoppo-github.mjs --dry-run
@@ -53,7 +55,7 @@ jobs:
         id: revision
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Deploy from the permitted Pages branch and wait
-        if: steps.due.outputs.changed == 'true' || github.event_name == 'push'
+        if: steps.due.outputs.changed == 'true'
         uses: actions/github-script@v7
         env:
           SITE_SHA: ${{ steps.revision.outputs.sha }}
