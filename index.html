@@ -246,7 +246,7 @@
         : '조건에 맞는 체험이 없습니다. 지역이나 연령을 바꿔 보세요.';
     }
     filters.addEventListener('change', filterOutings);
-    filters.addEventListener('reset', () => queueMicrotask(filterOutings));
+    filters.addEventListener('reset', () => setTimeout(filterOutings, 0));
     winter.addEventListener('click', () => {
       filters.elements.namedItem('place').value = '실내';
       filterOutings();
