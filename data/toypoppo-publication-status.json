@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-16T05:13:17.820Z",
-  "operationDate": "2026-12-16",
+  "updatedAt": "2026-12-16T17:56:28.502Z",
+  "operationDate": "2026-12-17",
   "items": [
     {
       "date": "2026-11-26",
@@ -190,13 +190,16 @@
     {
       "date": "2026-12-16",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "기차 테이블에서 놀 게임, 루미큐브 트래블과 도블 챙기기 전 확인",
       "description": "여행용이라는 이름보다 이동 중에 흩어진 부품을 다시 찾을 수 있는지가 중요합니다. 무릎 위 가방을 받침으로 쓰는 상황과 테이블을 쓸 수 있는 상황을 나눠 보세요.",
       "target": "blog/family-train-trip-20261216.html",
       "url": "https://toypoppo.kr/blog/family-train-trip-20261216.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-16T17:56:28.502Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/49865374552"
     },
     {
       "date": "2026-12-17",
@@ -310,6 +313,6 @@
     }
   ],
   "todayCount": 1,
-  "readyCount": 11,
+  "readyCount": 10,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
