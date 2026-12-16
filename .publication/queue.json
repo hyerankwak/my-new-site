@@ -181,14 +181,17 @@
     {
       "date": "2026-12-16",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "형제가 자는 시간에 꺼낼 장난감, 혼자 하는 퍼즐과 브릭",
       "description": "늦은 저녁에는 소리 크기만큼이나 정리 방식이 중요합니다. 한 문제를 끝내고 상자에 담고 싶은 아이와 만든 모양을 다음 날까지 남기고 싶은 아이에게 필요한 놀이 공간은 다릅니다.",
       "source": ".publication/articles/family-quiet-desk-20261216.html",
       "target": "blog/family-quiet-desk-20261216.html",
       "url": "https://toypoppo.kr/blog/family-quiet-desk-20261216.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-16T05:12:11.300Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/49724397478"
     },
     {
       "date": "2026-12-16",
