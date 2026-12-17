@@ -226,14 +226,17 @@
     {
       "date": "2026-12-17",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "블록 선물 전에 확인할 한 가지, 집에 있는 블록과 이어 쓸까",
       "description": "선물할 집에 이미 블록이 있다면 제품 상자나 바닥의 모델명을 사진으로 받아 두세요. 겉으로 비슷해도 아이가 평소 혼자 끼우고 분리하는 크기가 다를 수 있습니다.",
       "source": ".publication/articles/family-first-brick-20261217.html",
       "target": "blog/family-first-brick-20261217.html",
       "url": "https://toypoppo.kr/blog/family-first-brick-20261217.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-17T12:57:01.168Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/50058026183"
     },
     {
       "date": "2026-12-18",
