@@ -211,14 +211,17 @@
     {
       "date": "2026-12-17",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "나이 차 나는 형제의 첫 게임, 속도 경쟁이 불편할 때",
       "description": "먼저 알아본 사람이 계속 이기면 작은아이는 규칙을 익히기도 전에 손을 놓기 쉽습니다. 둘 다 자기 차례에 한 번씩 선택할 수 있는 게임을 후보로 두고 무엇을 고르는지 함께 보면 좋습니다.",
       "source": ".publication/articles/family-siblings-turns-20261217.html",
       "target": "blog/family-siblings-turns-20261217.html",
       "url": "https://toypoppo.kr/blog/family-siblings-turns-20261217.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-17T05:46:28.691Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/49986341277"
     },
     {
       "date": "2026-12-17",
