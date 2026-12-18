@@ -1,4 +1,4 @@
-﻿const regionOrder = ["전국", "서울", "경기", "인천", "부산", "대구", "대전", "광주", "울산", "세종", "충청", "전라", "강원", "경상", "제주", "기타"];
+const regionOrder = ["전국", "서울", "경기", "인천", "부산", "대구", "대전", "광주", "울산", "세종", "충청", "전라", "강원", "경상", "제주", "기타"];
 
 const fallbackFairs = [
   {
@@ -14,7 +14,7 @@ const fallbackFairs = [
 ];
 
 let allFairs = [];
-let visibleCount = 12;
+let visibleCount = 20;
 const loadMore = document.querySelector('#fair-load-more');
 const resultCount = document.querySelector('#fair-results-count');
 let activeRegion = document.body.dataset.defaultRegion || "전국";
@@ -98,7 +98,7 @@ function getCuratedFairs(type) {
 }
 
 function renderMiniFair(fair) {
-  const detailUrl = fair.detailUrl ? escapeAttribute(fair.detailUrl) : "";
+  const detailUrl = fair.detailUrl ? escapeAttribute('/'+fair.detailUrl.replace(/^\/+/,'')) : "";
   const href = detailUrl || escapeAttribute(fair.link || "#");
   return `
     <article class="mini-fair">
@@ -113,7 +113,7 @@ function renderMiniFair(fair) {
 
 function renderFairCard(fair) {
   const safeTitle = escapeHtml(fair.title || "웨딩박람회");
-  const detailUrl = fair.detailUrl ? escapeAttribute(fair.detailUrl) : "";
+  const detailUrl = fair.detailUrl ? escapeAttribute('/'+fair.detailUrl.replace(/^\/+/,'')) : "";
   const titleHtml = detailUrl
     ? `<a class="fair-title-link" href="${detailUrl}">${safeTitle}</a>`
     : safeTitle;
