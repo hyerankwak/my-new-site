@@ -241,14 +241,17 @@
     {
       "date": "2026-12-18",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "가족 모임 놀이, 젠가를 쌓을까 할리갈리 종을 놓을까",
       "description": "모임에 큰 식탁이 있어도 음식과 컵을 치운 뒤 쓸 자리는 작을 수 있습니다. 탑을 둘 안정된 자리와 모든 사람이 중앙의 종에 손을 뻗을 자리를 각각 생각해 보세요.",
       "source": ".publication/articles/family-family-party-20261218.html",
       "target": "blog/family-family-party-20261218.html",
       "url": "https://toypoppo.kr/blog/family-family-party-20261218.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-18T09:29:55.927Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/50266677753"
     },
     {
       "date": "2026-12-18",
