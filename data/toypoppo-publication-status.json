@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-18T09:31:55.629Z",
+  "updatedAt": "2026-12-18T11:10:59.049Z",
   "operationDate": "2026-12-18",
   "items": [
     {
@@ -246,13 +246,16 @@
     {
       "date": "2026-12-18",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "시간을 재면 긴장하는 아이, 속도보다 한 수를 생각하는 게임",
       "description": "문제를 천천히 풀 때 설명을 잘하는 아이에게는 정답을 먼저 외치는 방식이 부담일 수 있습니다. 자기 차례에 숫자 조합을 보는 놀이와 상대의 길을 예상하는 놀이를 비교해 보세요.",
       "target": "blog/family-gift-without-timer-20261218.html",
       "url": "https://toypoppo.kr/blog/family-gift-without-timer-20261218.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-18T11:10:59.049Z",
+      "verifiedAt": null,
+      "runUrl": null
     },
     {
       "date": "2026-12-19",
@@ -319,9 +322,141 @@
       "url": "https://toypoppo.kr/blog/family-weekend-play-corner-20261221.html",
       "slot": "family-buying-guide",
       "campaign": "family-gift-week-20261215"
+    },
+    {
+      "date": "2026-12-22",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "국립중앙박물관 초등 해설, 동생이 함께 갈 때 표를 고르는 법",
+      "description": "형은 설명을 듣고 싶어 하지만 동생은 긴 이야기를 듣기 어렵다면 온 가족의 표부터 담지 마세요. 박물관 입장과 외부 해설 프로그램은 신청 단위가 다를 수 있습니다.",
+      "target": "blog/seoul-history-sibling-202612.html",
+      "url": "https://toypoppo.kr/blog/seoul-history-sibling-202612.html",
+      "slot": "family-activity",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-22",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "숫자 타일을 사기 전, 종이 여섯 장으로 규칙 찾기",
+      "description": "숫자를 순서대로 놓을 수 있어도 빈칸에 어떤 숫자가 들어갈지 설명하는 일은 다른 놀이입니다. 집에 있는 종이를 먼저 써 보세요.",
+      "target": "blog/tile-pattern-incomplete-202612.html",
+      "url": "https://toypoppo.kr/blog/tile-pattern-incomplete-202612.html",
+      "slot": "family-buying-guide",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-23",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "제주 아르떼 키즈파크, 아이 둘과 어른 한 명의 입장비 적는 순서",
+      "description": "아이 나이가 다르면 어린이 표 한 종류를 두 장 선택하기 전에 연령 경계와 보호자 입장 조건을 따로 봐야 합니다.",
+      "target": "blog/jeju-indoor-companion-202612.html",
+      "url": "https://toypoppo.kr/blog/jeju-indoor-companion-202612.html",
+      "slot": "family-activity",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-23",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "듀플로와 작은 블록을 함께 선물받았다면 섞기 전에 할 일",
+      "description": "집에 어린 동생이 있다면 두 제품을 한 바구니에 붓기 전에 각 상자의 사용 연령과 주의 문구를 확인하세요.",
+      "target": "blog/blocks-shared-desk-202612.html",
+      "url": "https://toypoppo.kr/blog/blocks-shared-desk-202612.html",
+      "slot": "family-buying-guide",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-24",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "부산 서면 어린이 팔찌 수업, 선물할 사람 손목을 미리 재는 이유",
+      "description": "아이가 직접 만들 팔찌를 다른 사람에게 선물한다면 수업에 오지 않는 사람의 손목 크기가 필요할 수 있습니다.",
+      "target": "blog/busan-bracelet-fit-202612.html",
+      "url": "https://toypoppo.kr/blog/busan-bracelet-fit-202612.html",
+      "slot": "family-activity",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-24",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "길 찾기 보드게임 전에 해 보는 말로만 지도 그리기",
+      "description": "아이가 차례를 기다리는 동안 할 일이 없다고 한다면 다른 사람의 경로를 설명하는 역할을 먼저 줘 보세요.",
+      "target": "blog/maze-verbal-game-202612.html",
+      "url": "https://toypoppo.kr/blog/maze-verbal-game-202612.html",
+      "slot": "family-buying-guide",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-25",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "경주 불국사·석굴암 가족 해설, 두 장소 사이 이동부터 물어보기",
+      "description": "한 상품명에 두 장소가 들어가도 이동 차량과 현장 입장 비용까지 포함됐다고 보면 실제 예산과 다를 수 있습니다.",
+      "target": "blog/gyeongju-winter-meet-202612.html",
+      "url": "https://toypoppo.kr/blog/gyeongju-winter-meet-202612.html",
+      "slot": "family-activity",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-25",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "젠가를 놓을 식탁이 흔들린다면 선물 전에 해보는 종이컵 실험",
+      "description": "균형 놀이에서 가족이 의자를 움직일 때마다 탑이 흔들린다면 아이의 손기술과 무관하게 게임이 끝날 수 있습니다.",
+      "target": "blog/tower-table-test-202612.html",
+      "url": "https://toypoppo.kr/blog/tower-table-test-202612.html",
+      "slot": "family-buying-guide",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-26",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "서울랜드 오후 입장권, 짧은 겨울 나들이에 맞는 시간 계산",
+      "description": "오후권의 이름보다 중요한 정보는 해당 날짜의 입장 가능 시각과 이용하고 싶은 시설의 마지막 운영 시간입니다.",
+      "target": "blog/seoulland-afternoon-202612.html",
+      "url": "https://toypoppo.kr/blog/seoulland-afternoon-202612.html",
+      "slot": "family-activity",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-26",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "그림 찾기 게임을 천천히 즐기는 세 문장 이야기 놀이",
+      "description": "속도에 부담을 느끼는 아이와는 같은 그림을 찾은 다음 이야기를 만드는 방식으로 순서를 바꿔 보세요.",
+      "target": "blog/story-cards-202612.html",
+      "url": "https://toypoppo.kr/blog/story-cards-202612.html",
+      "slot": "family-buying-guide",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-27",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "제주 비 예보가 바뀔 때, 실내 체험 표를 사기 전에 결정할 시각",
+      "description": "비가 그칠 가능성이 있으면 오전 내내 기다리다 실내 활동 시간까지 놓칠 수 있습니다. 가족이 결정을 내릴 마지막 시각을 미리 정해 보세요.",
+      "target": "blog/winter-plan-b-202612.html",
+      "url": "https://toypoppo.kr/blog/winter-plan-b-202612.html",
+      "slot": "family-activity",
+      "campaign": "family-winter-20261222"
+    },
+    {
+      "date": "2026-12-27",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "둘이 하는 게임을 살 때, 진 사람이 다시 도전할 수 있는지 보기",
+      "description": "둘이 노는 저녁에 한 판이 끝나고 바로 다시 시작할 수 있는 게임을 원한다면 정리하는 시간도 재 보세요.",
+      "target": "blog/two-player-rematch-202612.html",
+      "url": "https://toypoppo.kr/blog/two-player-rematch-202612.html",
+      "slot": "family-buying-guide",
+      "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 1,
-  "readyCount": 7,
+  "todayCount": 2,
+  "readyCount": 18,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }

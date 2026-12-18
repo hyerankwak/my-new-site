@@ -256,14 +256,17 @@
     {
       "date": "2026-12-18",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "시간을 재면 긴장하는 아이, 속도보다 한 수를 생각하는 게임",
       "description": "문제를 천천히 풀 때 설명을 잘하는 아이에게는 정답을 먼저 외치는 방식이 부담일 수 있습니다. 자기 차례에 숫자 조합을 보는 놀이와 상대의 길을 예상하는 놀이를 비교해 보세요.",
       "source": ".publication/articles/family-gift-without-timer-20261218.html",
       "target": "blog/family-gift-without-timer-20261218.html",
       "url": "https://toypoppo.kr/blog/family-gift-without-timer-20261218.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-18T11:10:59.049Z",
+      "verifiedAt": null,
+      "runUrl": null
     },
     {
       "date": "2026-12-19",
