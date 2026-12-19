@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-18T11:12:18.092Z",
-  "operationDate": "2026-12-18",
+  "updatedAt": "2026-12-19T06:09:54.365Z",
+  "operationDate": "2026-12-19",
   "items": [
     {
       "date": "2026-11-26",
@@ -260,13 +260,16 @@
     {
       "date": "2026-12-19",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "설명서대로 만들기와 자유 조립, 첫 퍼즐 선물의 차이",
       "description": "완성 모양을 보고 맞추기를 좋아하는 아이도 있고, 바퀴를 단 뒤 이름부터 지어 주는 아이도 있습니다. 둘 다 블록을 좋아한다는 말만 듣고 사면 기대한 놀이가 달라질 수 있습니다.",
       "target": "blog/family-design-or-copy-20261219.html",
       "url": "https://toypoppo.kr/blog/family-design-or-copy-20261219.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-19T06:09:54.365Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/50452710614"
     },
     {
       "date": "2026-12-19",
@@ -456,7 +459,7 @@
       "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 2,
-  "readyCount": 18,
+  "todayCount": 1,
+  "readyCount": 17,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
