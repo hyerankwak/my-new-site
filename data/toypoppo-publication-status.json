@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-19T06:11:01.800Z",
+  "updatedAt": "2026-12-19T12:17:30.749Z",
   "operationDate": "2026-12-19",
   "items": [
     {
@@ -274,13 +274,16 @@
     {
       "date": "2026-12-19",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "작은 책장에 둘 가족 게임, 상자 크기와 실제 놀이 면적 따져보기",
       "description": "책장에 들어가는 상자여도 펼친 뒤 식탁 한쪽을 다 쓸 수 있습니다. 빈 종이로 쓸 수 있는 자리를 표시한 뒤 중앙 판과 각자의 조각을 놓을 공간을 따로 남겨 보세요.",
       "target": "blog/family-small-shelf-20261219.html",
       "url": "https://toypoppo.kr/blog/family-small-shelf-20261219.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-19T12:17:30.749Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/50486316346"
     },
     {
       "date": "2026-12-20",
@@ -459,7 +462,7 @@
       "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 1,
-  "readyCount": 17,
+  "todayCount": 2,
+  "readyCount": 16,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
