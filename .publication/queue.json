@@ -316,14 +316,17 @@
     {
       "date": "2026-12-20",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "저녁 식사 뒤 한 판, 기다리는 동안 지루해하는 가족을 위한 선택",
       "description": "모두가 동시에 뭔가를 찾는 놀이라도 손을 쓰는 방식은 다릅니다. 각자 퍼즐을 맞추고 싶은지, 같은 카드들을 바라보다 빠르게 반응하고 싶은지 가족에게 물어보세요.",
       "source": ".publication/articles/family-after-dinner-20261220.html",
       "target": "blog/family-after-dinner-20261220.html",
       "url": "https://toypoppo.kr/blog/family-after-dinner-20261220.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-20T13:16:10.720Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/50629994862"
     },
     {
       "date": "2026-12-21",
