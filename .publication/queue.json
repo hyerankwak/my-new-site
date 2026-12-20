@@ -301,14 +301,17 @@
     {
       "date": "2026-12-20",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "처음 규칙을 가르치는 부모, 그림 찾기와 길 찾기 중 어디부터?",
       "description": "설명서를 처음부터 끝까지 읽어 주면 첫판 전에 관심이 흐려질 수 있습니다. 공통 그림 하나를 같이 찾는 시범과 목적지까지 손으로 길을 따라가는 시범 중 아이가 바로 흉내 내는 쪽을 살펴보세요.",
       "source": ".publication/articles/family-coaching-first-game-20261220.html",
       "target": "blog/family-coaching-first-game-20261220.html",
       "url": "https://toypoppo.kr/blog/family-coaching-first-game-20261220.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-20T06:15:31.882Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/50590096339"
     },
     {
       "date": "2026-12-20",
