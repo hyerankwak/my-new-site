@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-21T08:52:01.036Z",
-  "operationDate": "2026-12-21",
+  "updatedAt": "2026-12-21T18:54:43.414Z",
+  "operationDate": "2026-12-22",
   "items": [
     {
       "date": "2026-11-26",
@@ -330,13 +330,16 @@
     {
       "date": "2026-12-21",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "주말 놀이 공간 꾸리기, 쌓아 두는 블록과 다시 담는 퍼즐",
       "description": "거실 한쪽을 주말 놀이 자리로 정했다면 놀이가 끝난 뒤의 모습부터 상상해 보세요. 만든 자동차를 전시할 공간과 퍼즐 한 판을 처음 상태로 되돌려 상자에 넣을 공간은 쓰임이 다릅니다.",
       "target": "blog/family-weekend-play-corner-20261221.html",
       "url": "https://toypoppo.kr/blog/family-weekend-play-corner-20261221.html",
       "slot": "family-buying-guide",
-      "campaign": "family-gift-week-20261215"
+      "campaign": "family-gift-week-20261215",
+      "publishedAt": "2026-12-21T18:54:43.414Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/50874283950"
     },
     {
       "date": "2026-12-22",
@@ -472,6 +475,6 @@
     }
   ],
   "todayCount": 1,
-  "readyCount": 13,
+  "readyCount": 12,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
