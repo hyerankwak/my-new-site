@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-22T07:38:16.544Z",
-  "operationDate": "2026-12-22",
+  "updatedAt": "2026-12-22T16:43:08.092Z",
+  "operationDate": "2026-12-23",
   "items": [
     {
       "date": "2026-11-26",
@@ -358,13 +358,16 @@
     {
       "date": "2026-12-22",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "숫자 타일을 사기 전, 종이 여섯 장으로 규칙 찾기",
       "description": "숫자를 순서대로 놓을 수 있어도 빈칸에 어떤 숫자가 들어갈지 설명하는 일은 다른 놀이입니다. 집에 있는 종이를 먼저 써 보세요.",
       "target": "blog/tile-pattern-incomplete-202612.html",
       "url": "https://toypoppo.kr/blog/tile-pattern-incomplete-202612.html",
       "slot": "family-buying-guide",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-22T16:43:08.092Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51113009193"
     },
     {
       "date": "2026-12-23",
@@ -477,7 +480,7 @@
       "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 2,
-  "readyCount": 11,
+  "todayCount": 1,
+  "readyCount": 10,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
