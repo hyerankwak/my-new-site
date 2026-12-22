@@ -361,14 +361,17 @@
     {
       "date": "2026-12-22",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "국립중앙박물관 초등 해설, 동생이 함께 갈 때 표를 고르는 법",
       "description": "형은 설명을 듣고 싶어 하지만 동생은 긴 이야기를 듣기 어렵다면 온 가족의 표부터 담지 마세요. 박물관 입장과 외부 해설 프로그램은 신청 단위가 다를 수 있습니다.",
       "source": ".publication/articles/seoul-history-sibling-202612.html",
       "target": "blog/seoul-history-sibling-202612.html",
       "url": "https://toypoppo.kr/blog/seoul-history-sibling-202612.html",
       "slot": "family-activity",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-22T07:37:11.199Z",
+      "verifiedAt": null,
+      "runUrl": null
     },
     {
       "date": "2026-12-22",
