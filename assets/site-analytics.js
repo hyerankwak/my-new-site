@@ -13,6 +13,15 @@
   const query=new URLSearchParams(location.search);
   for(const name of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])if(query.has(name))safe.searchParams.set(name,query.get(name));
   let referrer='';try{const ref=new URL(document.referrer);referrer=ref.origin+ref.pathname}catch{}
+  document.addEventListener('click',e=>{
+    const link=e.target.closest?.('a[href]');if(!link)return;
+    let u;try{u=new URL(link.href,location.href)}catch{return}
+    const host=u.hostname.toLowerCase();let partner='';
+    for(const [domain,name] of [['replyalba.com','replyalba'],['myrealtrip.com','myrealtrip'],['myrealt.rip','myrealtrip'],['coupang.com','coupang'],['trip.com','tripcom']])if(host===domain||host.endsWith('.'+domain)){partner=name;break}
+    if(!partner)return;
+    if(partner==='replyalba'&&!u.pathname.startsWith('/pt/'))return;
+    gtag('event','affiliate_click',{partner,link_domain:host,placement:link.dataset.affiliatePlacement||'article',content_id:link.dataset.affiliateItem||location.pathname,page_location:location.origin+location.pathname,transport_type:'beacon'});
+  },true);
   gtag('js',new Date());
   gtag('config','G-8Y5SQ2W54C',{allow_google_signals:false,allow_ad_personalization_signals:false,page_location:safe.href,page_referrer:referrer});
   const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id=G-8Y5SQ2W54C';document.head.append(script);
