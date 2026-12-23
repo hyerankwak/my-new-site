@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-23T09:54:44.778Z",
+  "updatedAt": "2026-12-23T09:56:01.785Z",
   "operationDate": "2026-12-23",
   "items": [
     {
@@ -380,7 +380,7 @@
       "slot": "family-activity",
       "campaign": "family-winter-20261222",
       "publishedAt": "2026-12-23T09:54:44.778Z",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-23T09:56:01.785Z",
       "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51302959029"
     },
     {
