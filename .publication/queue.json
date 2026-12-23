@@ -406,14 +406,17 @@
     {
       "date": "2026-12-23",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "듀플로와 작은 블록을 함께 선물받았다면 섞기 전에 할 일",
       "description": "집에 어린 동생이 있다면 두 제품을 한 바구니에 붓기 전에 각 상자의 사용 연령과 주의 문구를 확인하세요.",
       "source": ".publication/articles/blocks-shared-desk-202612.html",
       "target": "blog/blocks-shared-desk-202612.html",
       "url": "https://toypoppo.kr/blog/blocks-shared-desk-202612.html",
       "slot": "family-buying-guide",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-23T17:14:42.429Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51391626666"
     },
     {
       "date": "2026-12-24",
