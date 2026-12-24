@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-23T17:15:59.859Z",
+  "updatedAt": "2026-12-24T03:13:58.838Z",
   "operationDate": "2026-12-24",
   "items": [
     {
@@ -400,13 +400,16 @@
     {
       "date": "2026-12-24",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "부산 서면 어린이 팔찌 수업, 선물할 사람 손목을 미리 재는 이유",
       "description": "아이가 직접 만들 팔찌를 다른 사람에게 선물한다면 수업에 오지 않는 사람의 손목 크기가 필요할 수 있습니다.",
       "target": "blog/busan-bracelet-fit-202612.html",
       "url": "https://toypoppo.kr/blog/busan-bracelet-fit-202612.html",
       "slot": "family-activity",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-24T03:13:58.838Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51498461828"
     },
     {
       "date": "2026-12-24",
@@ -486,7 +489,7 @@
       "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 1,
-  "readyCount": 8,
+  "todayCount": 2,
+  "readyCount": 7,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
