@@ -466,14 +466,17 @@
     {
       "date": "2026-12-25",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "젠가를 놓을 식탁이 흔들린다면 선물 전에 해보는 종이컵 실험",
       "description": "균형 놀이에서 가족이 의자를 움직일 때마다 탑이 흔들린다면 아이의 손기술과 무관하게 게임이 끝날 수 있습니다.",
       "source": ".publication/articles/tower-table-test-202612.html",
       "target": "blog/tower-table-test-202612.html",
       "url": "https://toypoppo.kr/blog/tower-table-test-202612.html",
       "slot": "family-buying-guide",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-25T13:40:28.271Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51793831796"
     },
     {
       "date": "2026-12-26",
