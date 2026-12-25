@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-24T11:28:22.435Z",
-  "operationDate": "2026-12-24",
+  "updatedAt": "2026-12-25T05:55:19.844Z",
+  "operationDate": "2026-12-25",
   "items": [
     {
       "date": "2026-11-26",
@@ -428,13 +428,16 @@
     {
       "date": "2026-12-25",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "경주 불국사·석굴암 가족 해설, 두 장소 사이 이동부터 물어보기",
       "description": "한 상품명에 두 장소가 들어가도 이동 차량과 현장 입장 비용까지 포함됐다고 보면 실제 예산과 다를 수 있습니다.",
       "target": "blog/gyeongju-winter-meet-202612.html",
       "url": "https://toypoppo.kr/blog/gyeongju-winter-meet-202612.html",
       "slot": "family-activity",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-25T05:55:19.844Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51735379254"
     },
     {
       "date": "2026-12-25",
@@ -492,7 +495,7 @@
       "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 3,
-  "readyCount": 6,
+  "todayCount": 1,
+  "readyCount": 5,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
