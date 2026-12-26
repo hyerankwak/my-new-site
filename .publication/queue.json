@@ -496,14 +496,17 @@
     {
       "date": "2026-12-26",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "그림 찾기 게임을 천천히 즐기는 세 문장 이야기 놀이",
       "description": "속도에 부담을 느끼는 아이와는 같은 그림을 찾은 다음 이야기를 만드는 방식으로 순서를 바꿔 보세요.",
       "source": ".publication/articles/story-cards-202612.html",
       "target": "blog/story-cards-202612.html",
       "url": "https://toypoppo.kr/blog/story-cards-202612.html",
       "slot": "family-buying-guide",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-26T12:56:50.902Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51950834964"
     },
     {
       "date": "2026-12-27",
