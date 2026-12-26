@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-25T13:41:56.407Z",
-  "operationDate": "2026-12-25",
+  "updatedAt": "2026-12-26T05:47:48.612Z",
+  "operationDate": "2026-12-26",
   "items": [
     {
       "date": "2026-11-26",
@@ -456,13 +456,16 @@
     {
       "date": "2026-12-26",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "서울랜드 오후 입장권, 짧은 겨울 나들이에 맞는 시간 계산",
       "description": "오후권의 이름보다 중요한 정보는 해당 날짜의 입장 가능 시각과 이용하고 싶은 시설의 마지막 운영 시간입니다.",
       "target": "blog/seoulland-afternoon-202612.html",
       "url": "https://toypoppo.kr/blog/seoulland-afternoon-202612.html",
       "slot": "family-activity",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-26T05:47:48.612Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/51904997993"
     },
     {
       "date": "2026-12-26",
@@ -498,7 +501,7 @@
       "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 2,
-  "readyCount": 4,
+  "todayCount": 1,
+  "readyCount": 3,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
