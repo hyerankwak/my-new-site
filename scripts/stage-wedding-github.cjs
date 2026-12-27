@@ -8,6 +8,9 @@ const fairs=JSON.parse(fs.readFileSync(path.join(root,'data/fairs.json'),'utf8')
 const lifecycle=Object.fromEntries(fairs.filter(x=>x.detailUrl).map(x=>['/'+x.detailUrl.replace(/\.html$/,'').replace(/\/$/,''),x.endDate||'1970-01-01']));
 const unavailable=fairs.filter(x=>x.detailUrl&&x.status!=='active').map(x=>'/'+x.detailUrl.replace(/\.html$/,'').replace(/\/$/,''));
 const workerFile=path.join(root,'_worker.js');let worker=fs.readFileSync(workerFile,'utf8');
+if(!worker.includes('const publicFairCatalog='))throw Error('Public fair catalog marker missing');
+const publicCatalog=fairs.filter(f=>f.status==='active').map(({title,region,date,place,link,detailUrl,startDate,endDate,status,lastChecked})=>({title,region,date,place,link,detailUrl,startDate,endDate,status,lastChecked}));
+worker=worker.replace(/const publicFairCatalog=\[[^\n]*\];/,'const publicFairCatalog='+JSON.stringify(publicCatalog)+';');
 if(!/const ends=\{[^\n]*\};/.test(worker)||!worker.includes('const unavailableFairPaths='))throw Error('Fair lifecycle markers missing');
 worker=worker.replace(/const ends=\{[^\n]*\};/,'const ends='+JSON.stringify(lifecycle)+';').replace(/const unavailableFairPaths=\[[^\n]*\];/,'const unavailableFairPaths='+JSON.stringify(unavailable)+';');
 fs.writeFileSync(workerFile,worker);

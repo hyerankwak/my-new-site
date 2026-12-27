@@ -106,7 +106,7 @@ function renderMiniFair(fair) {
         <strong>${escapeHtml(fair.title || "웨딩박람회")}</strong>
         <span>${escapeHtml(fair.date || "일정 확인")} · ${escapeHtml(fair.region || "전국")}</span>
       </a>
-      <a class="mini-cta" href="${escapeAttribute(fair.link || "#")}" target="_blank" rel="sponsored noopener">무료초대권 신청</a>
+      <a class="mini-cta" href="${escapeAttribute(fair.link || "#")}" target="_blank" rel="sponsored nofollow noopener" data-affiliate-placement="schedule-card">행사 날짜·초대 신청</a>
     </article>
   `;
 }
@@ -135,8 +135,9 @@ function renderFairCard(fair) {
           <li class="detail-place"><strong>장소</strong><span>${escapeHtml(fair.place || "장소 확인 필요")}</span></li>
           <li class="detail-benefit"><strong>혜택</strong><span>${escapeHtml(fair.benefit || "사전 신청 혜택 확인")}</span></li>
         </ul>
+        <p class="fair-source-check">신청처 확인 ${escapeHtml(fair.lastChecked || "")} · 접수 여부는 신청 화면에서 다시 확인하세요.</p>
         ${detailUrl ? `<a class="fair-detail-link" href="${detailUrl}">상세 정보 보기</a>` : ""}
-        <a class="fair-cta" href="${escapeAttribute(fair.link || "#")}" target="_blank" rel="sponsored noopener">무료초대권 신청</a>
+        <a class="fair-cta" href="${escapeAttribute(fair.link || "#")}" target="_blank" rel="sponsored nofollow noopener" data-affiliate-placement="schedule-card">행사 날짜·초대 신청</a>
       </div>
     </article>
   `;
