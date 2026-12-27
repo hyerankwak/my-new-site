@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-26T12:58:08.540Z",
-  "operationDate": "2026-12-26",
+  "updatedAt": "2026-12-27T08:46:45.637Z",
+  "operationDate": "2026-12-27",
   "items": [
     {
       "date": "2026-11-26",
@@ -484,13 +484,16 @@
     {
       "date": "2026-12-27",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "제주 비 예보가 바뀔 때, 실내 체험 표를 사기 전에 결정할 시각",
       "description": "비가 그칠 가능성이 있으면 오전 내내 기다리다 실내 활동 시간까지 놓칠 수 있습니다. 가족이 결정을 내릴 마지막 시각을 미리 정해 보세요.",
       "target": "blog/winter-plan-b-202612.html",
       "url": "https://toypoppo.kr/blog/winter-plan-b-202612.html",
       "slot": "family-activity",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-27T08:46:45.637Z",
+      "verifiedAt": null,
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/52083461464"
     },
     {
       "date": "2026-12-27",
@@ -504,7 +507,7 @@
       "campaign": "family-winter-20261222"
     }
   ],
-  "todayCount": 2,
-  "readyCount": 2,
+  "todayCount": 1,
+  "readyCount": 1,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
