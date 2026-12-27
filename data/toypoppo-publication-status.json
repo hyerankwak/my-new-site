@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-27T15:10:08.806Z",
+  "updatedAt": "2026-12-27T15:13:00.527Z",
   "operationDate": "2026-12-28",
   "items": [
     {
@@ -506,7 +506,7 @@
       "slot": "family-buying-guide",
       "campaign": "family-winter-20261222",
       "publishedAt": "2026-12-27T15:10:08.806Z",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-27T15:13:00.524Z",
       "runUrl": null
     }
   ],
