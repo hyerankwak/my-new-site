@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-27T08:48:02.846Z",
-  "operationDate": "2026-12-27",
+  "updatedAt": "2026-12-27T15:10:08.806Z",
+  "operationDate": "2026-12-28",
   "items": [
     {
       "date": "2026-11-26",
@@ -498,16 +498,19 @@
     {
       "date": "2026-12-27",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "둘이 하는 게임을 살 때, 진 사람이 다시 도전할 수 있는지 보기",
       "description": "둘이 노는 저녁에 한 판이 끝나고 바로 다시 시작할 수 있는 게임을 원한다면 정리하는 시간도 재 보세요.",
       "target": "blog/two-player-rematch-202612.html",
       "url": "https://toypoppo.kr/blog/two-player-rematch-202612.html",
       "slot": "family-buying-guide",
-      "campaign": "family-winter-20261222"
+      "campaign": "family-winter-20261222",
+      "publishedAt": "2026-12-27T15:10:08.806Z",
+      "verifiedAt": null,
+      "runUrl": null
     }
   ],
   "todayCount": 1,
-  "readyCount": 1,
+  "readyCount": 0,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
