@@ -556,7 +556,7 @@
     {
       "date": "2026-12-30",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "서울랜드 어린이 표, 나이와 놀이기구 이용 조건을 따로 확인",
       "description": "입장 가능한 나이라고 해서 아이가 원하는 모든 놀이기구를 탈 수 있는 것은 아닙니다. 표를 사기 전에 하고 싶은 활동부터 정합니다.",
       "source": ".publication/articles/seoulland-child-height-before-ticket-20261230.html",
@@ -564,9 +564,9 @@
       "url": "https://toypoppo.kr/blog/seoulland-child-height-before-ticket-20261230.html",
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
-      "publishedAt": null,
+      "publishedAt": "2026-12-30T11:11:09.292Z",
       "verifiedAt": null,
-      "runUrl": null
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/52737668086"
     },
     {
       "date": "2026-12-31",
