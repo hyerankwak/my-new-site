@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-30T02:17:23.353Z",
+  "updatedAt": "2026-12-30T02:22:53.038Z",
   "operationDate": "2026-12-30",
   "items": [
     {
@@ -511,15 +511,15 @@
     },
     {
       "date": "2026-12-30",
-      "scheduledTime": "12:10",
-      "status": "ready",
+      "scheduledTime": "11:22",
+      "status": "published",
       "title": "제주 아르떼 키즈파크, 아이 둘과 보호자 표를 한 번에 계산하기",
       "description": "아이 입장권만 비교하면 가족 전체 결제액을 놓치기 쉽습니다. 먼저 실제 이용할 아이와 동반 보호자를 각각 셉니다.",
       "target": "blog/jeju-arte-family-ticket-count-20261230.html",
       "url": "https://toypoppo.kr/blog/jeju-arte-family-ticket-count-20261230.html",
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
-      "publishedAt": null,
+      "publishedAt": "2026-12-30T02:22:53.038Z",
       "verifiedAt": null,
       "runUrl": null
     },
@@ -706,7 +706,7 @@
       "runUrl": null
     }
   ],
-  "todayCount": 0,
-  "readyCount": 14,
+  "todayCount": 1,
+  "readyCount": 13,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
