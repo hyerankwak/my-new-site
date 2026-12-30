@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-30T02:24:44.596Z",
+  "updatedAt": "2026-12-30T02:40:41.984Z",
   "operationDate": "2026-12-30",
   "items": [
     {
@@ -704,9 +704,93 @@
       "publishedAt": null,
       "verifiedAt": null,
       "runUrl": null
+    },
+    {
+      "date": "2027-01-06",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "아르떼 키즈파크 가족 방문, 보호자가 중간에 바뀌어도 될까",
+      "description": "아이와 들어간 보호자가 중간에 교대해야 한다면 티켓 인원과 재입장 조건을 먼저 확인하세요. 같은 가족이라는 이유로 자동 교대된다고 가정하지 않습니다.",
+      "target": "blog/jeju-arte-parent-reentry-plan-20261230.html",
+      "url": "https://toypoppo.kr/blog/jeju-arte-parent-reentry-plan-20261230.html",
+      "slot": "family-activity",
+      "campaign": "weekly-replenishment-20261230",
+      "publishedAt": null,
+      "verifiedAt": null,
+      "runUrl": null
+    },
+    {
+      "date": "2027-01-06",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "가족 보드게임, 첫 10분 설명을 아이가 따라갈 수 있는지",
+      "description": "재미있는 규칙도 처음 설명이 길면 저녁 놀이를 시작하기 어렵습니다. 새 게임을 살 때는 실제 플레이보다 배우는 장면부터 생각하세요.",
+      "target": "blog/family-game-instructions-first-ten-minutes-20261230.html",
+      "url": "https://toypoppo.kr/blog/family-game-instructions-first-ten-minutes-20261230.html",
+      "slot": "family-buying-guide",
+      "campaign": "weekly-replenishment-20261230",
+      "publishedAt": null,
+      "verifiedAt": null,
+      "runUrl": null
+    },
+    {
+      "date": "2027-01-07",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "서면 팔찌 만들기, 형제 두 명이 다른 재료를 고르면",
+      "description": "같은 시간에 체험해도 아이마다 고른 재료와 난이도가 다르면 끝나는 시각과 비용이 달라질 수 있습니다. 원하는 결과물부터 정합니다.",
+      "target": "blog/busan-bracelet-siblings-different-options-20261230.html",
+      "url": "https://toypoppo.kr/blog/busan-bracelet-siblings-different-options-20261230.html",
+      "slot": "family-activity",
+      "campaign": "weekly-replenishment-20261230",
+      "publishedAt": null,
+      "verifiedAt": null,
+      "runUrl": null
+    },
+    {
+      "date": "2027-01-07",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "보드게임 상자를 열었을 때, 시작 전에 구성품부터 세기",
+      "description": "선물받은 게임은 첫 판을 시작하기 전에 부품을 설명서와 맞춰 보면 누락과 규칙 혼동을 줄일 수 있습니다. 작은 부품은 어린 동생의 손이 닿지 않게 관리합니다.",
+      "target": "blog/boardgame-components-missing-after-open-20261230.html",
+      "url": "https://toypoppo.kr/blog/boardgame-components-missing-after-open-20261230.html",
+      "slot": "family-buying-guide",
+      "campaign": "weekly-replenishment-20261230",
+      "publishedAt": null,
+      "verifiedAt": null,
+      "runUrl": null
+    },
+    {
+      "date": "2027-01-08",
+      "scheduledTime": "12:10",
+      "status": "ready",
+      "title": "서울랜드 오후 방문, 남은 시간을 모두 놀이 시간으로 세지 않기",
+      "description": "오후에 도착하는 가족은 입장 시각부터 폐장까지의 시간이 실제 놀이 가능한 시간과 다를 수 있습니다. 식사와 이동, 대기를 먼저 나눠 적으세요.",
+      "target": "blog/seoulland-afternoon-ticket-time-budget-20261230.html",
+      "url": "https://toypoppo.kr/blog/seoulland-afternoon-ticket-time-budget-20261230.html",
+      "slot": "family-activity",
+      "campaign": "weekly-replenishment-20261230",
+      "publishedAt": null,
+      "verifiedAt": null,
+      "runUrl": null
+    },
+    {
+      "date": "2027-01-08",
+      "scheduledTime": "20:10",
+      "status": "ready",
+      "title": "다음 체험 고르기, 아이가 좋았던 이유 두 개를 말하게 하기",
+      "description": "재미있었다는 한마디를 조금 더 구체적으로 바꾸면 다음 가족 나들이를 고르기 쉬워집니다. 별도 교구 없이 사진 두 장과 종이만 있으면 됩니다.",
+      "target": "blog/kids-next-trip-choice-two-reasons-20261230.html",
+      "url": "https://toypoppo.kr/blog/kids-next-trip-choice-two-reasons-20261230.html",
+      "slot": "family-learning",
+      "campaign": "weekly-replenishment-20261230",
+      "publishedAt": null,
+      "verifiedAt": null,
+      "runUrl": null
     }
   ],
   "todayCount": 1,
-  "readyCount": 13,
+  "readyCount": 19,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
