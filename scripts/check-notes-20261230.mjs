@@ -7,7 +7,7 @@ import worker from '../_worker.js';
 globalThis.HTMLRewriter=class {on(){return this;}transform(response){return response;}};
 const source=readFileSync(new URL('../_worker.js',import.meta.url),'utf8');const start=source.indexOf('fairNotes.push(...')+'fairNotes.push(...'.length;const notes=JSON.parse(source.slice(start,source.indexOf(');',start))).filter(x=>x.checkedAt==='2026-12-30');
 test('new notes remain hidden until scheduled time and disable referral after the event ends',async t=>{
- t.mock.timers.enable({apis:['Date'],now:Date.parse('2026-12-29T00:00:00+09:00')});assert.equal(notes.length,7);
+ t.mock.timers.enable({apis:['Date'],now:Date.parse('2026-12-29T00:00:00+09:00')});assert.equal(notes.length,10);
  for(const n of notes){
   const at=Date.parse(n.date+'T10:00:00+09:00');const request=new Request('https://wedding-guide.co.kr/visit-notes/'+n.slug);
   t.mock.timers.setTime(at-1);assert.equal((await worker.fetch(request,{},{})).status,404);
