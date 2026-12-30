@@ -85,3 +85,6 @@ jobs:
         run: |
           echo '## ToyPoppo GitHub publisher' >> "$GITHUB_STEP_SUMMARY"
           node scripts/publish-toypoppo-github.mjs --dry-run >> "$GITHUB_STEP_SUMMARY"
+      - name: Check eight-site reserve and missed publications without AI
+        if: always()
+        run: node scripts/check-affiliate-reserve.mjs
