@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T02:45:25.347609+00:00",
+  "generatedAt": "2026-12-31T00:16:58.011075+00:00",
   "sites": [
     {
       "id": "taiwan",
@@ -105,6 +105,26 @@
           "url": "https://taiwanroute.co.kr/guides/taipei-family-duplicate-booking-cleanup",
           "title": "타이베이 호텔 후보 두 곳을 잡아뒀다면, 중복 예약 정리표",
           "at": "2027-01-08T20:10:00+09:00"
+        },
+        {
+          "url": "https://taiwanroute.co.kr/guides/taipei-caesar-premier-double-double-four",
+          "title": "타이베이 시저파크 4인실: 프리미어 더블더블의 침대·면적 확인",
+          "at": "2027-01-09T09:10:00+09:00"
+        },
+        {
+          "url": "https://taiwanroute.co.kr/guides/taipei-caesar-checkin-deposit-family-budget",
+          "title": "시저파크 타이베이 체크인 준비: 객실료와 보증금을 나눠 계산",
+          "at": "2027-01-09T20:10:00+09:00"
+        },
+        {
+          "url": "https://taiwanroute.co.kr/guides/taipei-family-two-room-refund-cost-example",
+          "title": "타이베이 객실 두 개 취소, 한 방만 환불 불가라면 손실은 얼마",
+          "at": "2027-01-10T09:10:00+09:00"
+        },
+        {
+          "url": "https://taiwanroute.co.kr/guides/taipei-breakfast-three-night-break-even",
+          "title": "타이베이 가족 조식 3박, 포함 요금 차액을 실제 식사 횟수로 비교",
+          "at": "2027-01-10T20:10:00+09:00"
         }
       ]
     },
@@ -211,6 +231,26 @@
           "url": "https://jhrtrip.com/guides/okinawa-family-washer-in-room-or-shared",
           "title": "오키나와 가족 숙소 세탁기, 객실 전용과 공용의 차이",
           "at": "2027-01-08T20:10:00+09:00"
+        },
+        {
+          "url": "https://jhrtrip.com/guides/tokyo-mimaru-ueno-east-four-singles-bunk",
+          "title": "미마루 도쿄 우에노 EAST, 싱글 네 개와 이층침대 객실 비교",
+          "at": "2027-01-09T09:10:00+09:00"
+        },
+        {
+          "url": "https://jhrtrip.com/guides/tokyo-mimaru-ueno-east-washer-laundry",
+          "title": "미마루 우에노 EAST 세탁, 객실 내 세탁기와 공용 시설 구분",
+          "at": "2027-01-09T20:10:00+09:00"
+        },
+        {
+          "url": "https://jhrtrip.com/guides/tokyo-family-apartment-two-twins-three-nights",
+          "title": "도쿄 가족 아파트먼트와 트윈룸 두 개, 3박 전체 비용 비교표",
+          "at": "2027-01-10T09:10:00+09:00"
+        },
+        {
+          "url": "https://jhrtrip.com/guides/tokyo-family-kitchen-breakfast-budget",
+          "title": "도쿄 주방 있는 가족 숙소, 아침을 직접 준비하면 차액을 메울까",
+          "at": "2027-01-10T20:10:00+09:00"
         }
       ]
     },
@@ -317,6 +357,26 @@
           "url": "https://mysingaporetrip.co.kr/articles/singapore-family-two-stays-checkin-names",
           "title": "싱가포르 두 숙소 예약, 대표자가 중간에 바뀌는 가족 일정",
           "at": "2027-01-08T20:10:00+09:00"
+        },
+        {
+          "url": "https://mysingaporetrip.co.kr/articles/singapore-sentosa-family-36-deluxe-44",
+          "title": "빌리지 호텔 센토사 패밀리룸 36㎡와 디럭스 패밀리 44㎡ 비교",
+          "at": "2027-01-09T09:10:00+09:00"
+        },
+        {
+          "url": "https://mysingaporetrip.co.kr/articles/singapore-sentosa-family-two-bathroom-morning",
+          "title": "센토사 가족룸 욕실 두 개, 아침 준비 시간이 얼마나 달라질까",
+          "at": "2027-01-09T20:10:00+09:00"
+        },
+        {
+          "url": "https://mysingaporetrip.co.kr/articles/singapore-sentosa-city-split-four-night-total",
+          "title": "싱가포르 4박, 센토사 2박+시내 2박이 연박보다 쌀까",
+          "at": "2027-01-10T09:10:00+09:00"
+        },
+        {
+          "url": "https://mysingaporetrip.co.kr/articles/singapore-family-flexible-rate-cancel-threshold",
+          "title": "싱가포르 가족 호텔 취소 가능 요금, 마감일 뒤에는 무엇이 남을까",
+          "at": "2027-01-10T20:10:00+09:00"
         }
       ]
     },
@@ -423,6 +483,26 @@
           "url": "https://thai-route-travel.rururubs.chatgpt.site/guides/bangkok-family-room-invoice-payer",
           "title": "방콕 두 가족 객실료, 결제자와 투숙자가 다를 때 확인할 것",
           "at": "2027-01-08T20:10:00+09:00"
+        },
+        {
+          "url": "https://thai-route-travel.rururubs.chatgpt.site/guides/bangkok-chatrium-sathon-hotel-residence-distinction",
+          "title": "방콕 차트리움 사톤, 호텔 객실과 장기 레지던스 견적을 구분",
+          "at": "2027-01-09T09:10:00+09:00"
+        },
+        {
+          "url": "https://thai-route-travel.rururubs.chatgpt.site/guides/bangkok-family-two-room-versus-suite-cost",
+          "title": "방콕 가족 방 두 개와 침실 둘 스위트, 객실 수까지 맞춘 계산",
+          "at": "2027-01-09T20:10:00+09:00"
+        },
+        {
+          "url": "https://thai-route-travel.rururubs.chatgpt.site/guides/bangkok-riverside-shuttle-missed-return-budget",
+          "title": "방콕 강변 호텔 무료 셔틀, 두 번 놓치면 숙박비 차이는",
+          "at": "2027-01-10T09:10:00+09:00"
+        },
+        {
+          "url": "https://thai-route-travel.rururubs.chatgpt.site/guides/bangkok-family-late-checkout-night-example",
+          "title": "방콕 늦은 귀국편, 레이트 체크아웃과 추가 1박을 같은 시간으로 비교",
+          "at": "2027-01-10T20:10:00+09:00"
         }
       ]
     },
@@ -565,6 +645,26 @@
           "url": "https://toypoppo.kr/blog/kids-next-trip-choice-two-reasons-20261230.html",
           "title": "다음 체험 고르기, 아이가 좋았던 이유 두 개를 말하게 하기",
           "at": "2027-01-08T20:10:00+09:00"
+        },
+        {
+          "url": "https://toypoppo.kr/blog/jeju-arte-unused-ticket-refund-check-20261231.html",
+          "title": "제주 아르떼 키즈파크 미사용 티켓, 사용 상태부터 확인하는 이유",
+          "at": "2027-01-09T12:10:00+09:00"
+        },
+        {
+          "url": "https://toypoppo.kr/blog/family-boardgame-first-purchase-total-20261231.html",
+          "title": "보드게임 첫 구매, 본판과 정리함을 한 번에 살 필요가 있을까",
+          "at": "2027-01-09T20:10:00+09:00"
+        },
+        {
+          "url": "https://toypoppo.kr/blog/busan-kids-bracelet-material-included-20261231.html",
+          "title": "서면 키즈 팔찌 만들기, 재료 포함과 추가 옵션을 구분하는 견적",
+          "at": "2027-01-10T12:10:00+09:00"
+        },
+        {
+          "url": "https://toypoppo.kr/blog/kids-family-receipt-two-column-game-20261231.html",
+          "title": "아이와 영수증 놀이, 꼭 쓴 돈과 선택한 돈 두 칸 나누기",
+          "at": "2027-01-10T20:10:00+09:00"
         }
       ]
     },
@@ -621,6 +721,16 @@
           "url": "https://mopick.co.kr/buying-notes/humidifier-filter-bundle-delivery-total/",
           "title": "가습기 필터 두 묶음, 배송비가 붙으면 단가가 어떻게 바뀔까",
           "at": "2027-01-08T09:20:00+09:00"
+        },
+        {
+          "url": "https://mopick.co.kr/buying-notes/humidifier-filter-bundle-three-options-example/",
+          "title": "가습기 필터 단품·2개·3개 묶음, 필요한 수량별 총액 계산",
+          "at": "2027-01-09T09:20:00+09:00"
+        },
+        {
+          "url": "https://mopick.co.kr/buying-notes/humidifier-capacity-water-carry-example/",
+          "title": "가습기 큰 물통과 작은 물통, 급수 횟수만으로 고르지 않기",
+          "at": "2027-01-10T09:20:00+09:00"
         }
       ]
     },
@@ -677,6 +787,16 @@
           "url": "https://wedding-guide.co.kr/visit-notes/cheongju-appliance-cashback-calendar-20261230",
           "title": "청주 혼수 가전, 청구 할인과 나중에 받는 혜택을 나누기",
           "at": "2027-01-08T10:00:00+09:00"
+        },
+        {
+          "url": "https://wedding-guide.co.kr/visit-notes/suwon-contract-extra-cost-example-20261231",
+          "title": "수원 웨딩 상담, 기본 200만원과 필수 추가금의 전체 견적",
+          "at": "2027-01-09T10:00:00+09:00"
+        },
+        {
+          "url": "https://wedding-guide.co.kr/visit-notes/cheongnyangni-two-quotes-cashback-example-20261231",
+          "title": "청량리 혼수 견적, 지금 결제액과 나중에 받는 혜택 비교",
+          "at": "2027-01-10T10:00:00+09:00"
         }
       ]
     }
