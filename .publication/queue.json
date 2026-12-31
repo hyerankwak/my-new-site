@@ -571,7 +571,7 @@
     {
       "date": "2026-12-31",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "부산 서면 팔찌 체험, 재료 변경을 더한 가족 총액 비교",
       "description": "체험의 시작 가격과 가족이 만들고 싶은 결과물의 가격이 같지 않을 수 있습니다. 재료와 참여 인원을 맞춰 비교하세요.",
       "source": ".publication/articles/busan-bracelet-child-option-total-20261230.html",
@@ -579,9 +579,9 @@
       "url": "https://toypoppo.kr/blog/busan-bracelet-child-option-total-20261230.html",
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
-      "publishedAt": null,
+      "publishedAt": "2026-12-31T10:45:59.668Z",
       "verifiedAt": null,
-      "runUrl": null
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/52950528271"
     },
     {
       "date": "2026-12-31",
