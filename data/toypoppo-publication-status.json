@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-31T10:47:06.185Z",
-  "operationDate": "2026-12-31",
+  "updatedAt": "2026-12-31T18:41:45.924Z",
+  "operationDate": "2027-01-01",
   "items": [
     {
       "date": "2026-11-26",
@@ -554,16 +554,16 @@
     {
       "date": "2026-12-31",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "경주 가족 도슨트, 최소 인원과 실제 참여 인원을 맞추기",
       "description": "부모님과 아이가 함께하는 설명형 체험은 단독 진행 여부뿐 아니라 누가 인원에 포함되는지가 중요합니다.",
       "target": "blog/gyeongju-family-private-headcount-20261230.html",
       "url": "https://toypoppo.kr/blog/gyeongju-family-private-headcount-20261230.html",
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
-      "publishedAt": null,
+      "publishedAt": "2026-12-31T18:41:45.924Z",
       "verifiedAt": null,
-      "runUrl": null
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/53018934327"
     },
     {
       "date": "2027-01-01",
@@ -847,6 +847,6 @@
     }
   ],
   "todayCount": 1,
-  "readyCount": 21,
+  "readyCount": 20,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
