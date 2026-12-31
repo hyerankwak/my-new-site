@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-31T18:41:45.924Z",
+  "updatedAt": "2026-12-31T18:43:02.814Z",
   "operationDate": "2027-01-01",
   "items": [
     {
@@ -562,7 +562,7 @@
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
       "publishedAt": "2026-12-31T18:41:45.924Z",
-      "verifiedAt": null,
+      "verifiedAt": "2026-12-31T18:43:02.814Z",
       "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/53018934327"
     },
     {
