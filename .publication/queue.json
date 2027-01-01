@@ -616,7 +616,7 @@
     {
       "date": "2027-01-01",
       "scheduledTime": "20:10",
-      "status": "ready",
+      "status": "published",
       "title": "서울랜드 가족이 따로 도착한다면, 바우처 한 장을 나눌 수 있을까",
       "description": "먼저 오는 가족과 오후에 합류하는 가족이 있다면 한 주문의 표를 나눠 사용할 수 있는지 결제 전에 물어야 합니다.",
       "source": ".publication/articles/seoulland-family-separate-arrivals-20261230.html",
@@ -624,9 +624,9 @@
       "url": "https://toypoppo.kr/blog/seoulland-family-separate-arrivals-20261230.html",
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
-      "publishedAt": null,
+      "publishedAt": "2027-01-01T11:44:07.036Z",
       "verifiedAt": null,
-      "runUrl": null
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/53133692566"
     },
     {
       "date": "2027-01-02",
