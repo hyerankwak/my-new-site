@@ -2,7 +2,7 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2026-12-31T18:43:02.814Z",
+  "updatedAt": "2027-01-01T08:12:26.727Z",
   "operationDate": "2027-01-01",
   "items": [
     {
@@ -568,16 +568,16 @@
     {
       "date": "2027-01-01",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "제주 비 오는 날 체험, 귀국편 앞에 넣을 때 남길 시간",
       "description": "실내 체험을 비행기 앞에 넣으면 날씨를 피할 수 있지만 체험 시간이 곧바로 여유 시간은 아닙니다. 이동과 정리를 별도로 잡습니다.",
       "target": "blog/jeju-arte-flight-day-buffer-20261230.html",
       "url": "https://toypoppo.kr/blog/jeju-arte-flight-day-buffer-20261230.html",
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
-      "publishedAt": null,
+      "publishedAt": "2027-01-01T08:12:26.727Z",
       "verifiedAt": null,
-      "runUrl": null
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/53111453304"
     },
     {
       "date": "2027-01-01",
@@ -846,7 +846,7 @@
       "runUrl": null
     }
   ],
-  "todayCount": 1,
-  "readyCount": 20,
+  "todayCount": 2,
+  "readyCount": 19,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
