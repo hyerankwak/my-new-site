@@ -2,8 +2,8 @@
   "version": 1,
   "engine": "github-actions",
   "repository": "hyerankwak/my-new-site",
-  "updatedAt": "2027-01-01T11:45:13.175Z",
-  "operationDate": "2027-01-01",
+  "updatedAt": "2027-01-02T03:40:33.233Z",
+  "operationDate": "2027-01-02",
   "items": [
     {
       "date": "2026-11-26",
@@ -596,16 +596,16 @@
     {
       "date": "2027-01-02",
       "scheduledTime": "12:10",
-      "status": "ready",
+      "status": "published",
       "title": "경주 도슨트 전날 10분, 아이가 물어볼 질문 세 개 준비",
       "description": "설명을 많이 듣게 하는 것보다 아이가 궁금해하는 장면 하나를 정하면 체험 선택도 쉬워집니다. 참여형 수업이 아이에게 맞는지 먼저 살펴보세요.",
       "target": "blog/gyeongju-kids-docent-before-after-20261230.html",
       "url": "https://toypoppo.kr/blog/gyeongju-kids-docent-before-after-20261230.html",
       "slot": "family-activity",
       "campaign": "weekly-replenishment-20261230",
-      "publishedAt": null,
+      "publishedAt": "2027-01-02T03:40:33.233Z",
       "verifiedAt": null,
-      "runUrl": null
+      "runUrl": "https://github.com/hyerankwak/my-new-site/actions/runs/53243356161"
     },
     {
       "date": "2027-01-02",
@@ -846,7 +846,7 @@
       "runUrl": null
     }
   ],
-  "todayCount": 3,
-  "readyCount": 18,
+  "todayCount": 1,
+  "readyCount": 17,
   "workflowUrl": "https://github.com/hyerankwak/my-new-site/actions/workflows/publish-toypoppo.yml"
 }
